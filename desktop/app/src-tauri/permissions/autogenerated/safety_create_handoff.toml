@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-safety-create-handoff"
+description = "Enables the safety_create_handoff command without any pre-configured scope."
+commands.allow = ["safety_create_handoff"]
+
+[[permission]]
+identifier = "deny-safety-create-handoff"
+description = "Denies the safety_create_handoff command without any pre-configured scope."
+commands.deny = ["safety_create_handoff"]

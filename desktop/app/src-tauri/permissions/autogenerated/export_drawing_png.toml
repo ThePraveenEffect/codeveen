@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-export-drawing-png"
+description = "Enables the export_drawing_png command without any pre-configured scope."
+commands.allow = ["export_drawing_png"]
+
+[[permission]]
+identifier = "deny-export-drawing-png"
+description = "Denies the export_drawing_png command without any pre-configured scope."
+commands.deny = ["export_drawing_png"]

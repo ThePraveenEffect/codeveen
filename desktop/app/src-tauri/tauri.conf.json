@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; script-src 'self' asset: http://asset.localhost; style-src 'self' 'unsafe-inline' asset: http://asset.localhost; img-src 'self' data: asset: http://asset.localhost; media-src 'self' data: asset: http://asset.localhost; font-src 'self' data: asset: http://asset.localhost; frame-src 'self' asset: http://asset.localhost; connect-src 'self' ipc: http://ipc.localhost https://live.dodopayments.com https://test.dodopayments.com https://api.anthropic.com",
+      "devCsp": "default-src 'self' ipc: http://ipc.localhost; script-src 'self' asset: http://asset.localhost; style-src 'self' 'unsafe-inline' asset: http://asset.localhost; img-src 'self' data: asset: http://asset.localhost; media-src 'self' data: asset: http://asset.localhost; font-src 'self' data: asset: http://asset.localhost; frame-src 'self' asset: http://asset.localhost; connect-src 'self' ipc: http://ipc.localhost ws://localhost:* http://localhost:* https://live.dodopayments.com https://test.dodopayments.com https://api.anthropic.com",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "$HOME/Work/**",
+          "$HOME/external/**",
+          "/run/media/**/Work/**"
+        ]
+      }
+    },
+    "windows": [
+      {
+        "backgroundColor": "#050507",
+        "height": 900,
+        "minHeight": 480,
+        "minWidth": 800,
+        "title": "CodeVeen",
+        "width": 1440,
+        "decorations": false,
+        "shadow": true,
+        "resizable": true,
+        "maximizable": true
+      }
+    ]
+  },
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "bundle": {
+    "active": true,
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "targets": "all"
+  },
+  "identifier": "com.codeveen.desktop",
+  "productName": "CodeVeen",
+  "version": "0.2.0"
+}

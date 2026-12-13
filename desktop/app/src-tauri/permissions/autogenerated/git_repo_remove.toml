@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-repo-remove"
+description = "Enables the git_repo_remove command without any pre-configured scope."
+commands.allow = ["git_repo_remove"]
+
+[[permission]]
+identifier = "deny-git-repo-remove"
+description = "Denies the git_repo_remove command without any pre-configured scope."
+commands.deny = ["git_repo_remove"]

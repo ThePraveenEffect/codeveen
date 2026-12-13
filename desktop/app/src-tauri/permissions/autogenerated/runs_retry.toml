@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-runs-retry"
+description = "Enables the runs_retry command without any pre-configured scope."
+commands.allow = ["runs_retry"]
+
+[[permission]]
+identifier = "deny-runs-retry"
+description = "Denies the runs_retry command without any pre-configured scope."
+commands.deny = ["runs_retry"]

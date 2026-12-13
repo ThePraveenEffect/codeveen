@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-trust-tier-override"
+description = "Enables the trust_tier_override command without any pre-configured scope."
+commands.allow = ["trust_tier_override"]
+
+[[permission]]
+identifier = "deny-trust-tier-override"
+description = "Denies the trust_tier_override command without any pre-configured scope."
+commands.deny = ["trust_tier_override"]

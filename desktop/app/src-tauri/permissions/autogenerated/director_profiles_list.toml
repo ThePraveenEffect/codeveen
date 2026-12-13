@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-director-profiles-list"
+description = "Enables the director_profiles_list command without any pre-configured scope."
+commands.allow = ["director_profiles_list"]
+
+[[permission]]
+identifier = "deny-director-profiles-list"
+description = "Denies the director_profiles_list command without any pre-configured scope."
+commands.deny = ["director_profiles_list"]

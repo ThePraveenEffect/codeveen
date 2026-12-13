@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-grow-seed"
+description = "Enables the grow_seed command without any pre-configured scope."
+commands.allow = ["grow_seed"]
+
+[[permission]]
+identifier = "deny-grow-seed"
+description = "Denies the grow_seed command without any pre-configured scope."
+commands.deny = ["grow_seed"]

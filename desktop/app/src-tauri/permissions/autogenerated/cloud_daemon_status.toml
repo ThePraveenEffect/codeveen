@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cloud-daemon-status"
+description = "Enables the cloud_daemon_status command without any pre-configured scope."
+commands.allow = ["cloud_daemon_status"]
+
+[[permission]]
+identifier = "deny-cloud-daemon-status"
+description = "Denies the cloud_daemon_status command without any pre-configured scope."
+commands.deny = ["cloud_daemon_status"]

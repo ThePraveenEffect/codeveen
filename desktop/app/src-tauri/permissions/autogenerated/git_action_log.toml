@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-action-log"
+description = "Enables the git_action_log command without any pre-configured scope."
+commands.allow = ["git_action_log"]
+
+[[permission]]
+identifier = "deny-git-action-log"
+description = "Denies the git_action_log command without any pre-configured scope."
+commands.deny = ["git_action_log"]

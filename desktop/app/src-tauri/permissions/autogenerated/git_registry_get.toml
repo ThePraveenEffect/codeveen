@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-registry-get"
+description = "Enables the git_registry_get command without any pre-configured scope."
+commands.allow = ["git_registry_get"]
+
+[[permission]]
+identifier = "deny-git-registry-get"
+description = "Denies the git_registry_get command without any pre-configured scope."
+commands.deny = ["git_registry_get"]

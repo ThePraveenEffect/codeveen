@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-safety-verify-receipt"
+description = "Enables the safety_verify_receipt command without any pre-configured scope."
+commands.allow = ["safety_verify_receipt"]
+
+[[permission]]
+identifier = "deny-safety-verify-receipt"
+description = "Denies the safety_verify_receipt command without any pre-configured scope."
+commands.deny = ["safety_verify_receipt"]

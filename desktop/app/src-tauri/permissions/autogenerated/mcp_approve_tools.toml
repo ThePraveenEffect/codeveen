@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-mcp-approve-tools"
+description = "Enables the mcp_approve_tools command without any pre-configured scope."
+commands.allow = ["mcp_approve_tools"]
+
+[[permission]]
+identifier = "deny-mcp-approve-tools"
+description = "Denies the mcp_approve_tools command without any pre-configured scope."
+commands.deny = ["mcp_approve_tools"]

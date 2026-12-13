@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-thread-pin-get"
+description = "Enables the thread_pin_get command without any pre-configured scope."
+commands.allow = ["thread_pin_get"]
+
+[[permission]]
+identifier = "deny-thread-pin-get"
+description = "Denies the thread_pin_get command without any pre-configured scope."
+commands.deny = ["thread_pin_get"]

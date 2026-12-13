@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-provider-auth-status-all"
+description = "Enables the provider_auth_status_all command without any pre-configured scope."
+commands.allow = ["provider_auth_status_all"]
+
+[[permission]]
+identifier = "deny-provider-auth-status-all"
+description = "Denies the provider_auth_status_all command without any pre-configured scope."
+commands.deny = ["provider_auth_status_all"]

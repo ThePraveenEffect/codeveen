@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-discover-repos"
+description = "Enables the git_discover_repos command without any pre-configured scope."
+commands.allow = ["git_discover_repos"]
+
+[[permission]]
+identifier = "deny-git-discover-repos"
+description = "Denies the git_discover_repos command without any pre-configured scope."
+commands.deny = ["git_discover_repos"]

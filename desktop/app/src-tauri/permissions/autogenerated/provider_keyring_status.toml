@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-provider-keyring-status"
+description = "Enables the provider_keyring_status command without any pre-configured scope."
+commands.allow = ["provider_keyring_status"]
+
+[[permission]]
+identifier = "deny-provider-keyring-status"
+description = "Denies the provider_keyring_status command without any pre-configured scope."
+commands.deny = ["provider_keyring_status"]

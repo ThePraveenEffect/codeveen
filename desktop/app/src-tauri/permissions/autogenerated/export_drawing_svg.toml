@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-export-drawing-svg"
+description = "Enables the export_drawing_svg command without any pre-configured scope."
+commands.allow = ["export_drawing_svg"]
+
+[[permission]]
+identifier = "deny-export-drawing-svg"
+description = "Denies the export_drawing_svg command without any pre-configured scope."
+commands.deny = ["export_drawing_svg"]

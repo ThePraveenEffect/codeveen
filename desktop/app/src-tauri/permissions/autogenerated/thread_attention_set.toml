@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-thread-attention-set"
+description = "Enables the thread_attention_set command without any pre-configured scope."
+commands.allow = ["thread_attention_set"]
+
+[[permission]]
+identifier = "deny-thread-attention-set"
+description = "Denies the thread_attention_set command without any pre-configured scope."
+commands.deny = ["thread_attention_set"]

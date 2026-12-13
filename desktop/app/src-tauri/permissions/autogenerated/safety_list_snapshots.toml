@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-safety-list-snapshots"
+description = "Enables the safety_list_snapshots command without any pre-configured scope."
+commands.allow = ["safety_list_snapshots"]
+
+[[permission]]
+identifier = "deny-safety-list-snapshots"
+description = "Denies the safety_list_snapshots command without any pre-configured scope."
+commands.deny = ["safety_list_snapshots"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cloud-list-schedules"
+description = "Enables the cloud_list_schedules command without any pre-configured scope."
+commands.allow = ["cloud_list_schedules"]
+
+[[permission]]
+identifier = "deny-cloud-list-schedules"
+description = "Denies the cloud_list_schedules command without any pre-configured scope."
+commands.deny = ["cloud_list_schedules"]

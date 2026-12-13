@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-provider-health"
+description = "Enables the provider_health command without any pre-configured scope."
+commands.allow = ["provider_health"]
+
+[[permission]]
+identifier = "deny-provider-health"
+description = "Denies the provider_health command without any pre-configured scope."
+commands.deny = ["provider_health"]

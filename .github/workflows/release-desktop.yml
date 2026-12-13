@@ -1,0 +1,101 @@
+# Builds Mac / Linux / Windows installers and uploads to a GitHub Release draft.
+# Trigger: push tag desktop-v* OR manual workflow_dispatch.
+# Site download buttons point at:
+#   https://github.com/<owner>/<repo>/releases/latest
+# After first successful run, paste asset names into landing Download section if needed.
+#
+# Docs: https://v2.tauri.app/distribute/pipelines/github/
+
+name: release-desktop
+
+on:
+  push:
+    tags:
+      - "desktop-v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-tauri:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: macos-latest
+            args: --target aarch64-apple-darwin
+          - platform: macos-latest
+            args: --target x86_64-apple-darwin
+          - platform: ubuntu-22.04
+            args: ""
+          - platform: windows-latest
+            args: ""
+
+    runs-on: ${{ matrix.platform }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Linux webkit deps
+        if: matrix.platform == 'ubuntu-22.04'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: pnpm
+          cache-dependency-path: desktop/app/pnpm-lock.yaml
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.platform == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/app/src-tauri -> target
+
+      - name: Install frontend deps
+        working-directory: desktop/app
+        run: pnpm install --frozen-lockfile
+
+      - name: Build + upload (tauri-action)
+        uses: tauri-apps/tauri-action@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional later: Apple notarization / Windows signing secrets
+          # APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          # APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          # APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+          # APPLE_ID: ${{ secrets.APPLE_ID }}
+          # APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          # APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          # TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          # TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          projectPath: desktop/app
+          tagName: desktop-v__VERSION__
+          releaseName: "CodeVeen Desktop v__VERSION__"
+          releaseBody: |
+            Native desktop for Mac, Linux, and Windows.
+
+            **Unsigned / draft builds** until Apple notarization + Windows SmartScreen reputation are set.
+            macOS: right-click → Open the first time. Windows: More info → Run anyway.
+
+            Free forever: Guard, Undo, Handoff, Usage, Needs-you, Memory, MCP, Skills.
+            Paid: Cloud $15/mo (daemon on YOUR hardware + BYOK) — see docs/DODO-SKUS.md.
+          # Must be published (not draft/prerelease) so /releases/latest resolves for site Download.
+          # First CI run: leave as draft until you smoke-test, then re-run with releaseDraft false
+          # OR manually Publish the draft once. Default for ship: published prerelease=false.
+          releaseDraft: false
+          prerelease: false
+          args: ${{ matrix.args }}

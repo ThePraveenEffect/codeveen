@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-provider-endpoint-set-headers"
+description = "Enables the provider_endpoint_set_headers command without any pre-configured scope."
+commands.allow = ["provider_endpoint_set_headers"]
+
+[[permission]]
+identifier = "deny-provider-endpoint-set-headers"
+description = "Denies the provider_endpoint_set_headers command without any pre-configured scope."
+commands.deny = ["provider_endpoint_set_headers"]

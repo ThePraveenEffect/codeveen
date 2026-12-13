@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-thread-permission-set"
+description = "Enables the thread_permission_set command without any pre-configured scope."
+commands.allow = ["thread_permission_set"]
+
+[[permission]]
+identifier = "deny-thread-permission-set"
+description = "Denies the thread_permission_set command without any pre-configured scope."
+commands.deny = ["thread_permission_set"]

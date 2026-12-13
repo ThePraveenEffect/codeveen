@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-replace-preview"
+description = "Enables the replace_preview command without any pre-configured scope."
+commands.allow = ["replace_preview"]
+
+[[permission]]
+identifier = "deny-replace-preview"
+description = "Denies the replace_preview command without any pre-configured scope."
+commands.deny = ["replace_preview"]

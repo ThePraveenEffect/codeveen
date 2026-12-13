@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-read-drawing"
+description = "Enables the read_drawing command without any pre-configured scope."
+commands.allow = ["read_drawing"]
+
+[[permission]]
+identifier = "deny-read-drawing"
+description = "Denies the read_drawing command without any pre-configured scope."
+commands.deny = ["read_drawing"]

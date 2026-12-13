@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-set-watcher"
+description = "Enables the set_watcher command without any pre-configured scope."
+commands.allow = ["set_watcher"]
+
+[[permission]]
+identifier = "deny-set-watcher"
+description = "Denies the set_watcher command without any pre-configured scope."
+commands.deny = ["set_watcher"]

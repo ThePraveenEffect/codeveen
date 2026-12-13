@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-set-seed-stage"
+description = "Enables the set_seed_stage command without any pre-configured scope."
+commands.allow = ["set_seed_stage"]
+
+[[permission]]
+identifier = "deny-set-seed-stage"
+description = "Denies the set_seed_stage command without any pre-configured scope."
+commands.deny = ["set_seed_stage"]
